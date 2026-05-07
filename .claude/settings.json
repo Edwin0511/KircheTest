@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.rokmp-bielefeld.de)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

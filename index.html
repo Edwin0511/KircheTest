@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Russisch Orthodoxe Kirchengemeinde Paderborn – Gemeinde zu Ehren der Hl. Gottesmutter-Ikone Feodorovskaya. Gottesdienste Sa & So ab 9:00 Uhr in Bad Lippspringe." />
+  <title>Russisch Orthodoxe Kirche Paderborn</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       SVG ICON SPRITE (inline for local-file compatibility)
+       ============================================================ -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <defs>
+      <symbol id="i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="12"  y1="1.5"  x2="12"   y2="22.5"/>
+        <line x1="8.5" y1="5"    x2="15.5" y2="5"/>
+        <line x1="2.5" y1="9.5"  x2="21.5" y2="9.5"/>
+        <line x1="8"   y1="16.5" x2="16"   y2="20.5"/>
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-7-7.2-7-12a7 7 0 1 1 14 0c0 4.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.5 19.8 19.8 0 0 1 1.62 2.84 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.8 12.8 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45 12.8 12.8 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></symbol>
+      <symbol id="i-candle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-1 1.5-1.5 2.5-.5 3.5S13.5 7 12 8"/><rect x="9" y="8" width="6" height="13" rx="1"/><line x1="7" y1="22" x2="17" y2="22"/></symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></symbol>
+      <symbol id="i-rings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/></symbol>
+      <symbol id="i-dove" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8c-1.5-2-4-2.5-6-1l-4 3H7c-2 0-3 1-3 2s1 2 2 2l2-1 1 2 2 1h3l3 3 3-1-1-3 1-1a4 4 0 0 0 1-6z"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+      <symbol id="i-bank" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="21" x2="21" y2="21"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="5 10 12 3 19 10"/><line x1="5" y1="10" x2="5" y2="21"/><line x1="9" y1="10" x2="9" y2="21"/><line x1="14" y1="10" x2="14" y2="21"/><line x1="19" y1="10" x2="19" y2="21"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="9" y1="18" x2="21" y2="18"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 3c-2 3-3 5.5-3 9s1 6 3 9M12 3c2 3 3 5.5 3 9s-1 6-3 9M3 12h18M4.2 7.5h15.6M4.2 16.5h15.6"/></symbol>
+      <symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header id="site-header">
+    <div class="header-inner">
+
+      <a href="#hero" class="logo" aria-label="Startseite">
+        <svg class="logo__cross icon-lg" aria-hidden="true"><use href="#i-cross"/></svg>
+        <div class="logo__text">
+          <span class="logo__primary" data-i18n="logo.primary">Orthodoxe Kirche Paderborn</span>
+          <span class="logo__sub" data-i18n="logo.sub">Moskauer Patriarchat</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="#about"    data-i18n="nav.about">Über uns</a>
+        <a href="#services" data-i18n="nav.services">Gottesdienste</a>
+        <a href="#special"  data-i18n="nav.special">Termine</a>
+        <a href="#gallery"  data-i18n="nav.gallery">Galerie</a>
+        <a href="#clergy"   data-i18n="nav.clergy">Geistliche</a>
+        <a href="#contact"  data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Sprache">
+          <button class="lang-btn active" id="lang-de" onclick="applyLang('de')">DE</button>
+          <button class="lang-btn"        id="lang-ru" onclick="applyLang('ru')">RU</button>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="#about"    data-i18n="nav.about">Über uns</a>
+    <a href="#services" data-i18n="nav.services">Gottesdienste</a>
+    <a href="#special"  data-i18n="nav.special">Termine</a>
+    <a href="#gallery"  data-i18n="nav.gallery">Galerie</a>
+    <a href="#clergy"   data-i18n="nav.clergy">Geistliche</a>
+    <a href="#contact"  data-i18n="nav.contact">Kontakt</a>
+  </nav>
+
+  <!-- ============================================================
+       MAIN
+       ============================================================ -->
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" aria-label="Willkommen">
+
+      <!-- Left: content -->
+      <div class="hero__left">
+        <div class="hero__accent-line" aria-hidden="true"></div>
+
+        <p class="hero__eyebrow" data-i18n="hero.eyebrow">
+          Berliner Diözese · Moskauer Patriarchat
+        </p>
+
+        <h1 class="hero__display">
+          <span data-i18n="hero.line1">Russisch Orthodoxe</span>
+          <em data-i18n="hero.line2">Kirche Paderborn</em>
+        </h1>
+
+        <p class="hero__parish" data-i18n="hero.parish">
+          Gemeinde zu Ehren der Hl. Gottesmutter-Ikone »Feodorovskaya«
+        </p>
+
+        <div class="hero__actions">
+          <a href="#services" class="btn btn--gold">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+            <span data-i18n="hero.cta1">Gottesdienste</span>
+          </a>
+          <a href="#contact" class="btn btn--outline">
+            <span data-i18n="hero.cta2">Kontakt aufnehmen</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: image mosaic -->
+      <div class="hero__right" aria-hidden="true">
+        <div class="hero__mosaic">
+          <div class="mosaic-img">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/61a/fc6/thumb_36_380_273_0_0_auto.jpeg"
+                 alt="Orthodoxe Kirche Bad Lippspringe" loading="eager" />
+          </div>
+          <div class="mosaic-img">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/718/efe/thumb_45_380_273_0_0_auto.jpeg"
+                 alt="Kircheninneres" loading="eager" />
+          </div>
+          <div class="mosaic-img">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/719/b7e/thumb_46_380_273_0_0_auto.jpeg"
+                 alt="Ikonostase" loading="lazy" />
+          </div>
+          <div class="mosaic-img">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/719/c31/thumb_47_380_273_0_0_auto.jpeg"
+                 alt="Gottesdienst" loading="lazy" />
+          </div>
+          <div class="mosaic-img">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/71a/706/thumb_49_380_273_0_0_auto.jpeg"
+                 alt="Gemeinde" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span class="hero__scroll-label" data-i18n="hero.scroll">Scrollen</span>
+      </div>
+
+    </section>
+
+    <!-- ========== INFO BAR ========== -->
+    <div id="infobar" role="complementary" aria-label="Schnellinfo">
+      <div class="infobar-inner">
+
+        <div class="infobar-item">
+          <svg class="icon icon-md infobar-item__icon" aria-hidden="true"><use href="#i-clock"/></svg>
+          <div>
+            <div class="infobar-item__label" data-i18n="info.1.label">Gottesdienste</div>
+            <div class="infobar-item__value" data-i18n="info.1.value">Sa &amp; So ab 9:00 Uhr</div>
+          </div>
+        </div>
+
+        <div class="infobar-item">
+          <svg class="icon icon-md infobar-item__icon" aria-hidden="true"><use href="#i-candle"/></svg>
+          <div>
+            <div class="infobar-item__label" data-i18n="info.2.label">Kirche geöffnet</div>
+            <div class="infobar-item__value" data-i18n="info.2.value">Ab 7:30 Uhr</div>
+          </div>
+        </div>
+
+        <div class="infobar-item">
+          <svg class="icon icon-md infobar-item__icon" aria-hidden="true"><use href="#i-pin"/></svg>
+          <div>
+            <div class="infobar-item__label" data-i18n="info.3.label">Standort</div>
+            <div class="infobar-item__value" data-i18n="info.3.value">Bad Lippspringe</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section-pad" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Image -->
+          <div class="about-visual reveal-left">
+            <div class="about-img-frame" aria-hidden="true"></div>
+            <div class="about-img-wrap">
+              <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/71a/aa2/thumb_50_380_273_0_0_auto.jpeg"
+                   alt="Russisch Orthodoxe Kirche Paderborn – Innenansicht"
+                   loading="lazy" />
+              <div class="about-img-placeholder" style="display:none; width:100%; height:100%; align-items:center; justify-content:center; background:var(--c-navy-3);">
+                <svg class="icon icon-2xl" style="color:var(--c-gold); opacity:0.4;" aria-hidden="true"><use href="#i-cross"/></svg>
+              </div>
+            </div>
+            <div class="about-badge">
+              <div class="about-badge__num">МП</div>
+              <div class="about-badge__text" data-i18n="about.badge">Moskauer Patriarchat</div>
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="about-text reveal-right">
+            <span class="eyebrow" data-i18n="about.eyebrow">Über unsere Gemeinde</span>
+            <h2 id="about-heading" class="heading-xl" data-i18n="about.heading">
+              Eine Heimat für orthodoxe Gläubige in Ostwestfalen
+            </h2>
+            <div class="ornament">
+              <div class="ornament__line"></div>
+              <svg class="ornament__cross icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+              <div class="ornament__line"></div>
+            </div>
+
+            <p data-i18n="about.p1">
+              Unsere Gemeinde trägt den Namen »Zu Ehren der Heiligen Gottesmutter-Ikone Feodorovskaya« und gehört zur Berliner Diözese der Russisch Orthodoxen Kirche Moskauer Patriarchat, Region Ostwestfalen-Lippe.
+            </p>
+            <p data-i18n="about.p2">
+              Wir feiern regelmäßige Gottesdienste an Samstagen und Sonntagen sowie besondere Liturgien zu den großen kirchlichen Festtagen. Darüber hinaus spenden wir alle heiligen Sakramente: Taufe, Trauung, Totenandacht und mehr.
+            </p>
+            <p data-i18n="about.p3">
+              Unsere Türen stehen allen offen, die den orthodoxen Glauben suchen – unabhängig von Herkunft und Sprache.
+            </p>
+
+            <div class="about-features reveal-group">
+              <div class="about-feature">
+                <svg class="about-feature__icon icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                <span class="about-feature__text" data-i18n="about.feat1">Russisch Orthodoxe Liturgie</span>
+              </div>
+              <div class="about-feature">
+                <svg class="about-feature__icon icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                <span class="about-feature__text" data-i18n="about.feat2">Alle heiligen Sakramente</span>
+              </div>
+              <div class="about-feature">
+                <svg class="about-feature__icon icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                <span class="about-feature__text" data-i18n="about.feat3">Berliner Diözese</span>
+              </div>
+              <div class="about-feature">
+                <svg class="about-feature__icon icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                <span class="about-feature__text" data-i18n="about.feat4">Kirchenchor &amp; Gemeinschaft</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services" class="section-pad" aria-labelledby="services-heading">
+      <div class="container">
+
+        <header class="services-header reveal">
+          <span class="eyebrow" data-i18n="services.eyebrow">Gottesdienste &amp; Sakramente</span>
+          <h2 id="services-heading" class="heading-xl" data-i18n="services.heading">Unser Angebot</h2>
+          <div class="ornament ornament--center">
+            <div class="ornament__line" style="background:rgba(196,147,58,0.4);"></div>
+            <svg class="ornament__cross icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+            <div class="ornament__line" style="background:rgba(196,147,58,0.4);"></div>
+          </div>
+        </header>
+
+        <div class="services-grid reveal-group">
+          <article class="service-card">
+            <svg class="service-card__icon icon icon-lg" aria-hidden="true"><use href="#i-candle"/></svg>
+            <h3 class="service-card__title" data-i18n="svc.1.title">Göttliche Liturgie</h3>
+            <p class="service-card__text" data-i18n="svc.1.text">Die heilige Messe wird jeden Samstag und Sonntag ab 9:00 Uhr in Bad Lippspringe gefeiert.</p>
+          </article>
+          <article class="service-card">
+            <svg class="service-card__icon icon icon-lg" aria-hidden="true"><use href="#i-drop"/></svg>
+            <h3 class="service-card__title" data-i18n="svc.2.title">Taufe (Kreschenie)</h3>
+            <p class="service-card__text" data-i18n="svc.2.text">Das Sakrament der heiligen Taufe wird nach Voranmeldung gespendet.</p>
+          </article>
+          <article class="service-card">
+            <svg class="service-card__icon icon icon-lg" aria-hidden="true"><use href="#i-rings"/></svg>
+            <h3 class="service-card__title" data-i18n="svc.3.title">Trauung (Wentschanije)</h3>
+            <p class="service-card__text" data-i18n="svc.3.text">Orthodoxe Hochzeitszeremonien werden nach Terminvereinbarung durchgeführt.</p>
+          </article>
+          <article class="service-card">
+            <svg class="service-card__icon icon icon-lg" aria-hidden="true"><use href="#i-dove"/></svg>
+            <h3 class="service-card__title" data-i18n="svc.4.title">Totenandacht (Panikhida)</h3>
+            <p class="service-card__text" data-i18n="svc.4.text">Gedenk- und Totengottesdienste werden regelmäßig und auf Anfrage gehalten.</p>
+          </article>
+          <article class="service-card">
+            <svg class="service-card__icon icon icon-lg" aria-hidden="true"><use href="#i-cross"/></svg>
+            <h3 class="service-card__title" data-i18n="svc.5.title">Salbung (Sobórovanie)</h3>
+            <p class="service-card__text" data-i18n="svc.5.text">Das Sakrament der Krankensalbung wird nach Absprache gespendet.</p>
+          </article>
+          <article class="service-card">
+            <svg class="service-card__icon icon icon-lg" aria-hidden="true"><use href="#i-star"/></svg>
+            <h3 class="service-card__title" data-i18n="svc.6.title">Kirchliche Feiertage</h3>
+            <p class="service-card__text" data-i18n="svc.6.text">Zu Ostern, Weihnachten und anderen großen Festtagen finden besondere Festliturgien statt.</p>
+          </article>
+        </div>
+
+        <!-- Schedule -->
+        <div class="schedule reveal">
+          <div class="schedule__head">
+            <svg class="icon icon-sm" style="color:var(--c-gold);" aria-hidden="true"><use href="#i-clock"/></svg>
+            <span class="schedule__head-title" data-i18n="sched.head">Gottesdienstplan</span>
+          </div>
+          <div class="schedule__row">
+            <span class="schedule__day"  data-i18n="sched.1.day">Samstag</span>
+            <span class="schedule__time" data-i18n="sched.1.time">Ab 9:00 Uhr · Kirche ab 7:30 geöffnet</span>
+            <span class="schedule__note" data-i18n="sched.1.note">Vesper &amp; Liturgie</span>
+          </div>
+          <div class="schedule__row">
+            <span class="schedule__day"  data-i18n="sched.2.day">Sonntag</span>
+            <span class="schedule__time" data-i18n="sched.2.time">Ab 9:00 Uhr · Kirche ab 7:30 geöffnet</span>
+            <span class="schedule__note" data-i18n="sched.2.note">Göttliche Liturgie</span>
+          </div>
+          <div class="schedule__row">
+            <span class="schedule__day"  data-i18n="sched.3.day">Kirchenfeste</span>
+            <span class="schedule__time" data-i18n="sched.3.time">Gesonderte Ankündigung</span>
+            <span class="schedule__note" data-i18n="sched.3.note">Bitte Priester kontaktieren</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== SPECIAL DATES ========== -->
+    <!--
+      ╔══════════════════════════════════════════════════════════════╗
+      ║  EREIGNISSE HINZUFÜGEN / BEARBEITEN:                        ║
+      ║  Kopieren Sie ein <div class="event-row"> und passen Sie    ║
+      ║  Datum (.event-date__day, __month, __year), Name            ║
+      ║  (.event-body__name) und Zeiten (.event-tag) an.            ║
+      ║  Vergangene Ereignisse können einfach gelöscht werden.       ║
+      ╚══════════════════════════════════════════════════════════════╝
+    -->
+    <section id="special" class="section-pad" aria-labelledby="special-heading">
+      <div class="container">
+
+        <header class="special-header reveal">
+          <span class="eyebrow" data-i18n="special.eyebrow">Besondere Zeiten</span>
+          <h2 id="special-heading" class="heading-xl" data-i18n="special.heading">Feiertage &amp; Sonderzeiten</h2>
+          <div class="ornament ornament--center">
+            <div class="ornament__line"></div>
+            <svg class="ornament__cross icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+            <div class="ornament__line"></div>
+          </div>
+          <p style="font-size:1.05rem; color:var(--c-text-2); max-width:600px; margin:0 auto;" data-i18n="special.lead">
+            Aktuelle Gottesdienstzeiten zu kirchlichen Festen und besonderen Anlässen.
+          </p>
+        </header>
+
+        <div class="special-grid reveal">
+
+          <!-- ── Ostern / Пасха ── -->
+          <div class="event-row">
+            <div class="event-date">
+              <div class="event-date__day">20</div>
+              <div class="event-date__month" data-i18n="month.apr">Apr</div>
+              <div class="event-date__year">2025</div>
+            </div>
+            <div class="event-body">
+              <div class="event-body__name" data-i18n="evt.1.name">Heilige Ostern</div>
+              <div class="event-body__desc" data-i18n="evt.1.desc">Das höchste Fest des orthodoxen Kirchenjahres</div>
+              <div class="event-body__times">
+                <span class="event-tag event-tag--gold">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                  <span data-i18n="evt.1.tag1">Sa 23:00 · Nachtliturgie</span>
+                </span>
+                <span class="event-tag event-tag--gold">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                  <span data-i18n="evt.1.tag2">So 9:00 · Festliturgie</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Himmelfahrt / Вознесение ── -->
+          <div class="event-row">
+            <div class="event-date">
+              <div class="event-date__day">29</div>
+              <div class="event-date__month" data-i18n="month.mai">Mai</div>
+              <div class="event-date__year">2025</div>
+            </div>
+            <div class="event-body">
+              <div class="event-body__name" data-i18n="evt.2.name">Christi Himmelfahrt</div>
+              <div class="event-body__desc" data-i18n="evt.2.desc">40 Tage nach Ostern</div>
+              <div class="event-body__times">
+                <span class="event-tag event-tag--gold">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                  <span data-i18n="evt.2.tag1">Do 9:00 · Festliturgie</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Pfingsten / Троица ── -->
+          <div class="event-row">
+            <div class="event-date">
+              <div class="event-date__day">8</div>
+              <div class="event-date__month" data-i18n="month.jun">Jun</div>
+              <div class="event-date__year">2025</div>
+            </div>
+            <div class="event-body">
+              <div class="event-body__name" data-i18n="evt.3.name">Pfingsten</div>
+              <div class="event-body__desc" data-i18n="evt.3.desc">Fest der Heiligen Dreifaltigkeit</div>
+              <div class="event-body__times">
+                <span class="event-tag event-tag--gold">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                  <span data-i18n="evt.3.tag1">So 9:00 · Festliturgie</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Weihnachten / Рождество ── -->
+          <div class="event-row">
+            <div class="event-date">
+              <div class="event-date__day">7</div>
+              <div class="event-date__month" data-i18n="month.jan">Jan</div>
+              <div class="event-date__year">2026</div>
+            </div>
+            <div class="event-body">
+              <div class="event-body__name" data-i18n="evt.4.name">Weihnachten</div>
+              <div class="event-body__desc" data-i18n="evt.4.desc">Geburt Jesu Christi nach dem Julianischen Kalender</div>
+              <div class="event-body__times">
+                <span class="event-tag event-tag--gold">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                  <span data-i18n="evt.4.tag1">Mi 9:00 · Festliturgie</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Taufe des Herrn / Богоявление ── -->
+          <div class="event-row">
+            <div class="event-date">
+              <div class="event-date__day">19</div>
+              <div class="event-date__month" data-i18n="month.jan">Jan</div>
+              <div class="event-date__year">2026</div>
+            </div>
+            <div class="event-body">
+              <div class="event-body__name" data-i18n="evt.5.name">Taufe des Herrn</div>
+              <div class="event-body__desc" data-i18n="evt.5.desc">Erscheinung des Herrn · Weihe des Wassers</div>
+              <div class="event-body__times">
+                <span class="event-tag event-tag--gold">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+                  <span data-i18n="evt.5.tag1">Mo 9:00 · Festliturgie · Wasserweihe</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="special-note reveal" data-i18n="special.note">
+          Angaben ohne Gewähr · Bei Fragen bitte Priester kontaktieren
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section id="gallery" class="section-pad" aria-labelledby="gallery-heading">
+      <div class="container-wide">
+
+        <header class="gallery-header reveal">
+          <span class="eyebrow" data-i18n="gallery.eyebrow">Unsere Kirche</span>
+          <h2 id="gallery-heading" class="heading-xl" data-i18n="gallery.heading">Einblicke</h2>
+          <div class="ornament ornament--center">
+            <div class="ornament__line"></div>
+            <svg class="ornament__cross icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+            <div class="ornament__line"></div>
+          </div>
+          <p style="font-size:1.05rem; color:var(--c-text-2); max-width:560px; margin:0 auto;" data-i18n="gallery.lead">
+            Bilder aus unserem Kirchenleben und unserem Gotteshaus in Bad Lippspringe.
+          </p>
+        </header>
+
+        <div class="gallery-grid reveal">
+          <div class="gal-item">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/61a/fc6/thumb_36_380_273_0_0_auto.jpeg"
+                 alt="Orthodoxe Kirche Bad Lippspringe" loading="lazy" />
+            <div class="gal-overlay"><svg class="gal-overlay__icon icon icon-md"><use href="#i-cross"/></svg></div>
+          </div>
+          <div class="gal-item">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/718/efe/thumb_45_380_273_0_0_auto.jpeg"
+                 alt="Kirchenraum" loading="lazy" />
+            <div class="gal-overlay"><svg class="gal-overlay__icon icon icon-md"><use href="#i-cross"/></svg></div>
+          </div>
+          <div class="gal-item">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/719/b7e/thumb_46_380_273_0_0_auto.jpeg"
+                 alt="Ikonostase" loading="lazy" />
+            <div class="gal-overlay"><svg class="gal-overlay__icon icon icon-md"><use href="#i-cross"/></svg></div>
+          </div>
+          <div class="gal-item">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/719/c31/thumb_47_380_273_0_0_auto.jpeg"
+                 alt="Gottesdienst" loading="lazy" />
+            <div class="gal-overlay"><svg class="gal-overlay__icon icon icon-md"><use href="#i-cross"/></svg></div>
+          </div>
+          <div class="gal-item">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/71a/706/thumb_49_380_273_0_0_auto.jpeg"
+                 alt="Gemeindeleben" loading="lazy" />
+            <div class="gal-overlay"><svg class="gal-overlay__icon icon icon-md"><use href="#i-cross"/></svg></div>
+          </div>
+          <div class="gal-item">
+            <img src="https://www.rokmp-bielefeld.de/storage/app/uploads/public/5c5/71a/aa2/thumb_50_380_273_0_0_auto.jpeg"
+                 alt="Orthodoxe Ikone" loading="lazy" />
+            <div class="gal-overlay"><svg class="gal-overlay__icon icon icon-md"><use href="#i-cross"/></svg></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CLERGY ========== -->
+    <section id="clergy" class="section-pad" aria-labelledby="clergy-heading">
+      <div class="container">
+
+        <header class="clergy-header reveal">
+          <span class="eyebrow" data-i18n="clergy.eyebrow">Unsere Geistlichen</span>
+          <h2 id="clergy-heading" class="heading-xl" data-i18n="clergy.heading">Das Priesterkollegium</h2>
+          <div class="ornament ornament--center">
+            <div class="ornament__line" style="background:rgba(196,147,58,0.3);"></div>
+            <svg class="ornament__cross icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+            <div class="ornament__line" style="background:rgba(196,147,58,0.3);"></div>
+          </div>
+        </header>
+
+        <div class="clergy-grid reveal-group">
+
+          <article class="clergy-card">
+            <div class="clergy-card__avatar">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-person"/></svg>
+            </div>
+            <p class="clergy-card__role" data-i18n="cl.1.role">Priester</p>
+            <h3 class="clergy-card__name">Alexander Ilin</h3>
+            <p class="clergy-card__sub" data-i18n="cl.1.sub">Gemeindepriester Paderborn</p>
+            <a href="tel:+4917634081902" class="clergy-card__phone">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>
+              0176 34081902
+            </a>
+          </article>
+
+          <article class="clergy-card">
+            <div class="clergy-card__avatar">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-cross"/></svg>
+            </div>
+            <p class="clergy-card__role" data-i18n="cl.2.role">Erzpriester · Kirchenvorsteher</p>
+            <h3 class="clergy-card__name">Sergej Ilin</h3>
+            <p class="clergy-card__sub" data-i18n="cl.2.sub">Leitung Diözese Ostwestfalen-Lippe</p>
+            <a href="tel:+4956447174961" class="clergy-card__phone">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>
+              05644 7174961
+            </a>
+          </article>
+
+          <article class="clergy-card">
+            <div class="clergy-card__avatar">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-person"/></svg>
+            </div>
+            <p class="clergy-card__role" data-i18n="cl.3.role">Diakon</p>
+            <h3 class="clergy-card__name">Andrej Ilin</h3>
+            <p class="clergy-card__sub" data-i18n="cl.3.sub">Diakon der Gemeinde</p>
+            <a href="#contact" class="clergy-card__phone" data-i18n="cl.contact">Kontakt aufnehmen</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section-pad" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Info -->
+          <div class="reveal-left">
+            <span class="eyebrow" data-i18n="contact.eyebrow">Besuchen Sie uns</span>
+            <h2 id="contact-heading" class="heading-xl" data-i18n="contact.heading">Kontakt &amp; Anfahrt</h2>
+            <div class="ornament">
+              <div class="ornament__line" style="background:rgba(196,147,58,0.4);"></div>
+              <svg class="ornament__cross icon icon-sm" aria-hidden="true"><use href="#i-cross"/></svg>
+              <div class="ornament__line" style="background:rgba(196,147,58,0.4);"></div>
+            </div>
+            <p class="intro" data-i18n="contact.intro">
+              Unsere Kirche befindet sich in Bad Lippspringe, im Herzen von Ostwestfalen-Lippe.
+            </p>
+
+            <div class="contact-item">
+              <svg class="contact-item__icon icon icon-md" aria-hidden="true"><use href="#i-pin"/></svg>
+              <div>
+                <div class="contact-item__label" data-i18n="contact.addr.l">Adresse</div>
+                <div class="contact-item__value">Maximilian-Kolbe-Straße 2<br>33175 Bad Lippspringe</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-item__icon icon icon-md" aria-hidden="true"><use href="#i-phone"/></svg>
+              <div>
+                <div class="contact-item__label" data-i18n="contact.phone1.l">Priester Alexander Ilin</div>
+                <div class="contact-item__value"><a href="tel:+4917634081902">0176 34081902</a></div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-item__icon icon icon-md" aria-hidden="true"><use href="#i-phone"/></svg>
+              <div>
+                <div class="contact-item__label" data-i18n="contact.phone2.l">Erzpriester Sergej Ilin</div>
+                <div class="contact-item__value"><a href="tel:+4956447174961">05644 7174961</a></div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-item__icon icon icon-md" aria-hidden="true"><use href="#i-clock"/></svg>
+              <div>
+                <div class="contact-item__label" data-i18n="contact.time.l">Gottesdienstzeiten</div>
+                <div class="contact-item__value" data-i18n="contact.time.v">Samstag &amp; Sonntag ab 9:00 Uhr</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-item__icon icon icon-md" aria-hidden="true"><use href="#i-globe"/></svg>
+              <div>
+                <div class="contact-item__label" data-i18n="contact.dio.l">Diözese</div>
+                <div class="contact-item__value" data-i18n="contact.dio.v">Berliner Diözese · Moskauer Patriarchat</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="reveal-right">
+            <div class="map-container">
+              <iframe
+                src="https://maps.google.com/maps?q=Maximilian-Kolbe-Stra%C3%9Fe+2,+33175+Bad+Lippspringe&output=embed&z=16"
+                title="Karte: Orthodoxe Kirche Bad Lippspringe"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div class="map-action">
+              <a href="https://www.google.com/maps/search/Maximilian-Kolbe-Stra%C3%9Fe+2,+33175+Bad+Lippspringe"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn--outline"
+                 style="font-size:0.75rem; padding:10px 20px;">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg>
+                <span data-i18n="contact.map.btn">In Google Maps öffnen</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DONATIONS ========== -->
+    <section id="donations" class="section-pad" aria-labelledby="donations-heading">
+      <div class="container">
+        <div class="donations-inner">
+
+          <!-- Text -->
+          <div class="reveal-left">
+            <span class="eyebrow" data-i18n="don.eyebrow">Unterstützen Sie uns</span>
+            <h2 id="donations-heading" class="heading-xl" data-i18n="don.heading">Spende für unsere Kirche</h2>
+            <div class="ornament">
+              <div class="ornament__line" style="background:rgba(255,255,255,0.25);"></div>
+              <svg class="ornament__cross icon icon-sm" style="color:var(--c-gold-light);" aria-hidden="true"><use href="#i-cross"/></svg>
+              <div class="ornament__line" style="background:rgba(255,255,255,0.25);"></div>
+            </div>
+            <p class="intro" data-i18n="don.intro">
+              Ihre Spende hilft uns, die Kirche zu erhalten, Gottesdienste zu gestalten und die Gemeinschaft zu stärken.
+            </p>
+            <blockquote class="donations-quote">
+              „Каждый уделяй по расположению сердца, не с огорчением и не с принуждением; ибо доброхотно дающего любит Бог."
+              <cite data-i18n="don.cite">2. Korinther 9:7</cite>
+            </blockquote>
+          </div>
+
+          <!-- Bank card -->
+          <div class="reveal-right">
+            <div class="bank-card">
+              <div class="bank-card__title">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-bank"/></svg>
+                <span data-i18n="don.card.title">Bankverbindung</span>
+              </div>
+
+              <div class="bank-field">
+                <div class="bank-field__label">IBAN</div>
+                <div class="bank-field__value" onclick="copyValue('DE27 4726 4367 6007 5282 00')" role="button" tabindex="0">
+                  <span>DE27 4726 4367 6007 5282 00</span>
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-copy"/></svg>
+                </div>
+              </div>
+
+              <div class="bank-field">
+                <div class="bank-field__label">BIC</div>
+                <div class="bank-field__value" onclick="copyValue('GENODEM1STM')" role="button" tabindex="0">
+                  <span>GENODEM1STM</span>
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-copy"/></svg>
+                </div>
+              </div>
+
+              <div class="bank-field">
+                <div class="bank-field__label" data-i18n="don.purpose.l">Verwendungszweck</div>
+                <div class="bank-field__value" onclick="copyValue('Spende fur Kirche Paderborn')" role="button" tabindex="0">
+                  <span>Spende fur Kirche Paderborn</span>
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-copy"/></svg>
+                </div>
+              </div>
+
+              <p class="bank-note" data-i18n="don.note">
+                Klicken Sie auf ein Feld, um den Wert in die Zwischenablage zu kopieren.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="site-footer" role="contentinfo">
+    <div class="footer-body">
+
+      <div class="footer-brand">
+        <a href="#hero" class="logo" aria-label="Startseite">
+          <svg class="logo__cross icon-lg" aria-hidden="true"><use href="#i-cross"/></svg>
+          <div class="logo__text">
+            <span class="logo__primary" data-i18n="logo.primary">Orthodoxe Kirche Paderborn</span>
+            <span class="logo__sub" data-i18n="logo.sub">Moskauer Patriarchat</span>
+          </div>
+        </a>
+        <p data-i18n="footer.brand.p">
+          Russisch Orthodoxe Kirchengemeinde in Paderborn · Berliner Diözese · Moskauer Patriarchat
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.nav.h">Navigation</h4>
+        <ul>
+          <li><a href="#about"    data-i18n="nav.about">Über uns</a></li>
+          <li><a href="#services" data-i18n="nav.services">Gottesdienste</a></li>
+          <li><a href="#special"  data-i18n="nav.special">Termine</a></li>
+          <li><a href="#gallery"  data-i18n="nav.gallery">Galerie</a></li>
+          <li><a href="#clergy"   data-i18n="nav.clergy">Geistliche</a></li>
+          <li><a href="#contact"  data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.com.h">Andere Gemeinden</h4>
+        <ul>
+          <li><a href="https://www.rokmp-bielefeld.de" target="_blank" rel="noopener">Bielefeld</a></li>
+          <li><span>Marsberg</span></li>
+          <li><span>Lippstadt</span></li>
+          <li><span>Brakel</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.con.h">Kontakt</h4>
+        <ul>
+          <li><a href="tel:+4917634081902">0176 34081902</a></li>
+          <li><a href="tel:+4956447174961">05644 7174961</a></li>
+          <li><span>Maximilian-Kolbe-Str. 2</span></li>
+          <li><span>33175 Bad Lippspringe</span></li>
+          <li><a href="https://www.rokmp-bielefeld.de" target="_blank" rel="noopener noreferrer">rokmp-bielefeld.de</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p data-i18n="footer.copy">© 2025 Russisch Orthodoxe Gemeinde Paderborn</p>
+      <p data-i18n="footer.sub">Berliner Diözese · Moskauer Patriarchat</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       TOAST
+       ============================================================ -->
+  <div id="toast" role="status" aria-live="polite">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg>
+    <span class="toast-msg"></span>
+  </div>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

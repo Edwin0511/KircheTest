@@ -1,0 +1,293 @@
+/* ================================================================
+   BASE.CSS  —  Design tokens, reset, typography, utilities
+   ================================================================ */
+
+/* ---- Design Tokens ---- */
+:root {
+  /* Colors */
+  --c-bg:          #07090f;
+  --c-navy:        #0c1220;
+  --c-navy-2:      #121a2e;
+  --c-navy-3:      #1a2440;
+  --c-gold:        #c4933a;
+  --c-gold-light:  #e8b858;
+  --c-gold-pale:   #f2dfa7;
+  --c-gold-dim:    rgba(196, 147, 58, 0.15);
+  --c-gold-border: rgba(196, 147, 58, 0.25);
+  --c-cream:       #f6edd8;
+  --c-cream-2:     #ede3cc;
+  --c-cream-3:     #e0d4ba;
+  --c-white:       #ffffff;
+  --c-text:        #1a1624;
+  --c-text-2:      #4e4a5c;
+  --c-text-3:      #8a8498;
+  --c-burgundy:    #5c0f0f;
+  --c-burg-2:      #7a1414;
+
+  /* Fonts */
+  --f-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --f-ui:      'Outfit', 'Helvetica Neue', sans-serif;
+
+  /* Spacing scale (8px base) */
+  --sp-1: 0.5rem;
+  --sp-2: 1rem;
+  --sp-3: 1.5rem;
+  --sp-4: 2rem;
+  --sp-6: 3rem;
+  --sp-8: 4rem;
+  --sp-12: 6rem;
+  --sp-16: 8rem;
+
+  /* Radius */
+  --r-sm:  6px;
+  --r-md:  12px;
+  --r-lg:  20px;
+  --r-xl:  32px;
+
+  /* Shadows */
+  --sh-sm:   0 2px 12px rgba(0,0,0,0.15);
+  --sh-md:   0 6px 30px rgba(0,0,0,0.22);
+  --sh-lg:   0 16px 60px rgba(0,0,0,0.35);
+  --sh-gold: 0 8px 40px rgba(196,147,58,0.2);
+
+  /* Transitions */
+  --tr: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --tr-fast: 0.2s ease;
+
+  /* Z-indices */
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-toast:   300;
+}
+
+/* ---- Reset ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--f-display);
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--c-text);
+  background: var(--c-bg);
+  overflow-x: hidden;
+}
+
+img, video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+ul, ol { list-style: none; }
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--c-navy); }
+::-webkit-scrollbar-thumb { background: var(--c-gold); border-radius: 3px; }
+
+/* ---- Typography ---- */
+h1, h2, h3, h4 {
+  font-family: var(--f-display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.display {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.heading-xl { font-size: clamp(2.2rem, 4.5vw, 3.8rem); }
+.heading-lg { font-size: clamp(1.8rem, 3vw, 2.8rem); }
+.heading-md { font-size: clamp(1.4rem, 2vw, 2rem); }
+
+.label {
+  font-family: var(--f-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.body-lg { font-size: 1.2rem; line-height: 1.8; }
+.body-md { font-size: 1.05rem; line-height: 1.75; }
+.body-sm { font-size: 0.9rem; line-height: 1.6; }
+
+/* ---- SVG Icon helper ---- */
+.icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.15em;
+  flex-shrink: 0;
+}
+
+.icon-sm  { width: 16px; height: 16px; }
+.icon-md  { width: 22px; height: 22px; }
+.icon-lg  { width: 32px; height: 32px; }
+.icon-xl  { width: 48px; height: 48px; }
+.icon-2xl { width: 64px; height: 64px; }
+
+/* ---- Layout Utilities ---- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--sp-4);
+}
+
+.container-wide {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--sp-4);
+}
+
+.section-pad { padding: clamp(4rem, 8vw, 7rem) 0; }
+
+/* ---- Ornament ---- */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: var(--sp-4);
+}
+
+.ornament--center { justify-content: center; }
+
+.ornament__line {
+  height: 1px;
+  background: var(--c-gold);
+  opacity: 0.45;
+  flex: 1;
+  max-width: 80px;
+}
+
+.ornament__cross {
+  color: var(--c-gold);
+  flex-shrink: 0;
+}
+
+/* ---- Section eyebrow ---- */
+.eyebrow {
+  font-family: var(--f-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--c-gold);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--f-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  border-radius: var(--r-sm);
+  border: none;
+  cursor: pointer;
+  transition: all var(--tr);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0);
+  transition: background var(--tr-fast);
+}
+
+.btn:hover::after { background: rgba(255,255,255,0.06); }
+
+.btn--gold {
+  background: var(--c-gold);
+  color: var(--c-navy);
+}
+.btn--gold:hover {
+  background: var(--c-gold-light);
+  transform: translateY(-2px);
+  box-shadow: var(--sh-gold);
+}
+
+.btn--outline {
+  background: transparent;
+  color: rgba(255,255,255,0.85);
+  border: 1px solid rgba(255,255,255,0.25);
+}
+.btn--outline:hover {
+  border-color: var(--c-gold);
+  color: var(--c-gold);
+  transform: translateY(-2px);
+}
+
+.btn--outline-dark {
+  background: transparent;
+  color: var(--c-text);
+  border: 1px solid rgba(0,0,0,0.2);
+}
+.btn--outline-dark:hover {
+  border-color: var(--c-gold);
+  color: var(--c-gold-dark, var(--c-gold));
+}
+
+/* ---- Toast ---- */
+#toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: var(--z-toast);
+  background: var(--c-navy-3);
+  border: 1px solid var(--c-gold-border);
+  color: var(--c-white);
+  font-family: var(--f-ui);
+  font-size: 0.85rem;
+  padding: 12px 20px;
+  border-radius: var(--r-sm);
+  box-shadow: var(--sh-lg);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#toast .icon { color: var(--c-gold); }
